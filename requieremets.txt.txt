@@ -1,0 +1,17 @@
+
+
+parola baza de date:
+secretParolaDragos!
+
+
+//baza de date
+
+
+C:\Windows\System32>docker volume create mysql-data
+mysql-data
+
+C:\Windows\System32>docker run --name mysql-containerTAP -e MYSQL_ROOT_PASSWORD=rootdragos -v mysql-data:/var/lib/mysql -p 3306:3306 -d MySQL
+
+chei:343-111
+000-001
+000-111
